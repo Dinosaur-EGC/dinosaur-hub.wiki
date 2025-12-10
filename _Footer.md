@@ -1,0 +1,1 @@
+![dinosaur](https://github.com/Dinosaur-EGC/dinosaur-hub/blob/main/app/static/img/logos/dino-logo1.png)
