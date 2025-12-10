@@ -9,4 +9,4 @@ A continuación se ofrecen las distintas formas de despliegue de la aplicación.
 Accede a: https://dinosaur-hub.onrender.com
 
 ### Aplicación en preproducción
-Accede a: 
+Accede a: https://dinosaur-hub-dev.onrender.com/
