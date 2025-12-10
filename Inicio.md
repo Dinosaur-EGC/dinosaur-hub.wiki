@@ -1,4 +1,5 @@
 ¡Bienvenido a la Wiki de Dinosaur Hub!
+Aquí se expondrá información relevante acerca de la realización del proyecto.
 _________  
 
 ### Menú
