@@ -16,7 +16,7 @@ _________
 | [Parilla Geniz, Nicolás](https://github.com/nombredeusuariodegithub) | 10 |
 | [Segura Gómez, Rafael](https://github.com/nombredeusuariodegithub) | 10 |
 
-### Menú
+## Menú
 
 [Despliegue](https://github.com/Dinosaur-EGC/dinosaur-hub/wiki/Despliegue-de-la-aplicaci%C3%B3n)
 
