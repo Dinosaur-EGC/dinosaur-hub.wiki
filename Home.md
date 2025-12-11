@@ -1,8 +1,8 @@
-¡Bienvenido a la Wiki de Dinosaur Hub!  
+# ¡Bienvenido a la Wiki de Dinosaur Hub!  
 Aquí se expondrá información relevante acerca de la realización del proyecto.
 _________  
 
-# Nombre del proyecto, por ejemplo: dinosaur-hub
+# Nombre del proyecto: dinosaur-hub
 * grupo 2
 * Curso escolar: 2025/2026
 * Asignatura: Evolución y gestión de la configuración
