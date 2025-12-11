@@ -23,3 +23,5 @@ _________
 [Reparto del trabajo](https://github.com/Dinosaur-EGC/dinosaur-hub/wiki/Reparto-del-trabajo)
 
 [Diario del equipo](https://github.com/Dinosaur-EGC/dinosaur-hub/wiki/Diario-de-Equipo)
+
+[Documento del proyecto](https://github.com/Dinosaur-EGC/dinosaur-hub/wiki/Documento-del-proyecto)
