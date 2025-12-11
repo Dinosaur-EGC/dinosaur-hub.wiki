@@ -2,6 +2,7 @@
 * grupo 2
 * Curso escolar: 2025/2026
 * Asignatura: Evolución y gestión de la configuración
+
 ## Miembros del grupo (en orden alfabético según apellido): 
 * [Ayala Díaz, Francisco](https://github.com/sbf6606)
 * [Corti, Max Cameron](https://github.com/MaxCorti1)
@@ -10,20 +11,13 @@
 * [Segura Gómez, Rafael](https://github.com/rafseggom)
 
 # Resumen de total de reuniones empleadas en el equipo
-* Total de reuniones: TR
-* Total de reuniones presenciales: TRP
-* Total de reuniones virtuales: TRV
-* Total de tiempo empleado en reuniones presenciales: TTRP
+* Total de reuniones: 3
+* Total de reuniones presenciales: 3
+* Total de reuniones virtuales: 0
+* Total de tiempo empleado en reuniones presenciales: 300 minutos
 * Total de tiempo empleado en reuniones virtuales: TTRP
 
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
-## ACTA 2024-01
-(_usar el formato año-identificador para poner número al acta. En dicho identificador se recomienda usar un número incremental. La primera reunión deberá tener los acuerdos tomados para el "acta fundacional" según lo que se refleja en el enunciado del proyecto_)
-* Asistentes: A, B, C
-* Acuerdos tomados:
-  * Acuerdo 2025-01-01: redacción del acuerdo
-  * ..
-  * Acuerdo 2025-01-NN: redacción del acuerdo
 
 ## ACTA 2025-01
 * Asistentes: Nicolás Parrilla Geniz, Max Cameron Corti, Javier Luque Ruiz, Francisco Ayala Díaz, Rafael Segura Gómez
