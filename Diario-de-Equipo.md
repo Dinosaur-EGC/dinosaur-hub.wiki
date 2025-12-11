@@ -43,4 +43,11 @@
 * Asistentes: Nicolás Parrilla Geniz, Max Cameron Corti, Javier Luque Ruiz, Francisco Ayala Díaz, Rafael Segura Gómez
 * Acuerdos tomados:
   * Acuerdo 2025-02-01: Se concreta el orden de las migraciones y el proceso de trabajar con ellas a partir de ahí.
-  * Acuerdo 2025-02-02: Se determinaron los aspectos del proyecto que requerían un mayor esfuerzo.
+  * Acuerdo 2025-02-02: Se determina los aspectos del proyecto que requerían un mayor esfuerzo.
+  * Acuerdo 2025-02-03: Se confirma el reparto oficial de las tareas pendientes.
+
+## ACTA 2025-03
+* Asistentes: Nicolás Parrilla Geniz, Max Cameron Corti, Javier Luque Ruiz, Francisco Ayala Díaz, Rafael Segura Gómez
+* Acuerdos tomados:
+  * Acuerdo 2025-03-01: Se concreta el dominio de los datasets.
+  * Acuerdo 2025-03-02: Se confirma el reparto oficial de las tareas pendientes.
