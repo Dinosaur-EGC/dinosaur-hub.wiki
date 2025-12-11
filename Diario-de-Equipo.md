@@ -3,11 +3,11 @@
 * Curso escolar: 2025/2026
 * Asignatura: Evolución y gestión de la configuración
 ## Miembros del grupo (en orden alfabético según apellido): 
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
+* [Ayala Díaz, Francisco](https://github.com/sbf6606)
+* [Corti, Max Cameron](https://github.com/MaxCorti1)
+* [Luque Ruiz, Javier](https://github.com/Javierluqueruiz)
+* [Parilla Geniz, Nicolás](https://github.com/QHX0329)
+* [Segura Gómez, Rafael](https://github.com/rafseggom)
 
 # Resumen de total de reuniones empleadas en el equipo
 * Total de reuniones: TR
