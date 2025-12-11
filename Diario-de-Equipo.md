@@ -21,13 +21,20 @@
 (_usar el formato año-identificador para poner número al acta. En dicho identificador se recomienda usar un número incremental. La primera reunión deberá tener los acuerdos tomados para el "acta fundacional" según lo que se refleja en el enunciado del proyecto_)
 * Asistentes: A, B, C
 * Acuerdos tomados:
-  * Acuerdo 2024-01-01: redacción del acuerdo
+  * Acuerdo 2025-01-01: redacción del acuerdo
   * ..
-  * Acuerdo 2024-01-NN: redacción del acuerdo
+  * Acuerdo 2025-01-NN: redacción del acuerdo
 
-## ACTA 2024-02
-* Asistentes: A, B, C
+## ACTA 2024-01
+* Asistentes: Nicolás Parrilla Geniz, Max Cameron Corti, Javier Luque Ruiz, Francisco Ayala Díaz, Rafael Segura Gómez
 * Acuerdos tomados:
-  * Acuerdo 2024-02-01: redacción del acuerdo
-  * ..
-  * Acuerdo 2024-02-NN: redacción del acuerdo
+  * Acuerdo 2024-01-01: Se aprueba la lista oficial de miembros del proyecto, incluyendo nombre y correo de contacto de cada integrante.
+  * Acuerdo 2024-01-02: Se define la descripción del proyecto como una evolución de UVLHub centrada en nuevas funcionalidades y la introducción de herramientas CI/CD.
+  * Acuerdo 2024-01-03: Se establecen los hitos oficiales del proyecto (Milestone 0, 1, 2 y 3) con sus fechas correspondientes.
+  * Acuerdo 2024-01-04: Se aprueba el procedimiento de gestión de conflictos, incluyendo falta de participación, discrepancias técnicas, conflictos por migraciones, desigualdad de habilidades, disputas por tareas y tareas críticas cercanas al plazo.
+  * Acuerdo 2024-01-05: Se adopta la metodología Conventional Commits como base para la política de commits.
+  * Acuerdo 2024-01-06: Se define el concepto de commit atómico y el procedimiento obligatorio para garantizar commits pequeños, enfocados, testeados y correctamente descritos.
+  * Acuerdo 2024-01-07: Se aprueba la política de ramas, incluyendo tipos de ramas (main, trunk, feature, test, fix, hotfix), nomenclatura oficial y la decisión de no usar pull requests. También se acuerda mantener despliegues automáticos en main y develop.
+  * Acuerdo 2024-01-08: Se confirma el reparto oficial de los Work Items entre los miembros del equipo.
+  * Acuerdo 2024-01-09: Se establece el procedimiento para futuros cambios en el Acta Fundacional, requiriendo aprobación del 80% del equipo.
+  * Acuerdo 2024-01-10: Se aprueba la sección de firma de interesados como validación del compromiso de los miembros del proyecto.
