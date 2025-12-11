@@ -1,9 +1,9 @@
 # Nombre del proyecto: dinosaur-hub
-* grupo 2
+* Grupo 2
 * Curso escolar: 2025/2026
 * Asignatura: Evolución y gestión de la configuración
 
-## Miembros del grupo (en orden alfabético según apellido): 
+## Miembros del grupo: 
 * [Ayala Díaz, Francisco](https://github.com/sbf6606)
 * [Corti, Max Cameron](https://github.com/MaxCorti1)
 * [Luque Ruiz, Javier](https://github.com/Javierluqueruiz)
@@ -15,7 +15,7 @@
 * Total de reuniones presenciales: 3
 * Total de reuniones virtuales: 0
 * Total de tiempo empleado en reuniones presenciales: 300 minutos
-* Total de tiempo empleado en reuniones virtuales: TTRP
+* Total de tiempo empleado en reuniones virtuales: 0 minutos
 
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 
