@@ -10,11 +10,11 @@ _________
 
 | Miembro | Implicación |
 | ------------- | ------------- |
-| [Corti, Max Cameron](https://github.com/nombredeusuariodegithub) | 10 |
-| [Ayala Díaz, Francisco](https://github.com/nombredeusuariodegithub) | 10 |
-| [Luque Ruiz, Javier](https://github.com/nombredeusuariodegithub) | 10 |
-| [Parilla Geniz, Nicolás](https://github.com/nombredeusuariodegithub) | 10 |
-| [Segura Gómez, Rafael](https://github.com/nombredeusuariodegithub) | 10 |
+| [Ayala Díaz, Francisco](https://github.com/sbf6606) | 10 |
+| [Corti, Max Cameron](https://github.com/MaxCorti1) | 10 |
+| [Luque Ruiz, Javier](https://github.com/Javierluqueruiz) | 10 |
+| [Parilla Geniz, Nicolás](https://github.com/QHX0329) | 10 |
+| [Segura Gómez, Rafael](https://github.com/rafseggom) | 10 |
 
 ## Menú
 
