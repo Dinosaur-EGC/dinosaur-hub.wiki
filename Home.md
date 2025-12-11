@@ -3,7 +3,7 @@ Aquí se expondrá información relevante acerca de la realización del proyecto
 _________  
 
 # Nombre del proyecto: dinosaur-hub
-* grupo 2
+* Grupo 2
 * Curso escolar: 2025/2026
 * Asignatura: Evolución y gestión de la configuración
 ## Miembros del equipo (en orden alfabético según apellido): escala de 1 al 10 con el esfuerzo hecho en el proyecto (10 mayor implicación, 1 menor implicación)
