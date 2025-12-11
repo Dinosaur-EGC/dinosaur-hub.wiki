@@ -13,6 +13,10 @@ _Nota: la Issue 2 corresponde a la refactorización de la fucionalidad del WI-70
 * Tareas de diseño gráfico: logos, favicon... ([Issue 8](https://github.com/orgs/Dinosaur-EGC/projects/1/views/1?pane=issue&itemId=138389064&issue=Dinosaur-EGC%7Cdinosaur-hub%7C8) | [Issue 25](https://github.com/orgs/Dinosaur-EGC/projects/1/views/1?pane=issue&itemId=143646946&issue=Dinosaur-EGC%7Cdinosaur-hub%7C25))
 
 ### Corti, Max Cameron
+* WI individual asignado: #100 ([Issue 6](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/6) | [Issue 17](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/17))  
+_Nota: la Issue 2 corresponde a la mejora de la fucionalidad del WI-100, necesaria debido a un bug que surgió.
+
+* Tests realizados: pruebas unitarias ([commit asociado](https://github.com/Dinosaur-EGC/dinosaur-hub/commit/5331613a3d487ddb66615604f73a3880bbbea708)), de carga ([Issue 18](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/18)) y de interfaz ([Issue 18](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/18)) para la WI-100. Dichas pruebas están en los archivos _app/modules/dataset/tests/test_trending.py_, _app/modules/dataset/tests/test_selenium.py_ y _app/modules/dataset/tests/locustfile.py_.
 
 ### Luque Ruiz, Javier
 
