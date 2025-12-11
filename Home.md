@@ -22,4 +22,4 @@ _________
 
 [Reparto del trabajo](https://github.com/Dinosaur-EGC/dinosaur-hub/wiki/Reparto-del-trabajo)
 
-[Diario del equipo](https://github.com/Dinosaur-EGC/dinosaur-hub/wiki/Diario-del-Equipo)
+[Diario del equipo](https://github.com/Dinosaur-EGC/dinosaur-hub/wiki/Diario-de-Equipo)
