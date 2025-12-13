@@ -9,7 +9,7 @@
 * [Luque Ruiz, Javier](https://github.com/Javierluqueruiz)
 * [Parilla Geniz, Nicolás](https://github.com/QHX0329)
 * [Segura Gómez, Rafael](https://github.com/rafseggom)
-* [Test Error](https://www.lego.com/es-es/404)
+
 
 # Resumen de total de reuniones empleadas en el equipo
 * Total de reuniones: 3
