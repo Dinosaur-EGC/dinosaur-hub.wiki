@@ -9,6 +9,7 @@
 * [Luque Ruiz, Javier](https://github.com/Javierluqueruiz)
 * [Parilla Geniz, Nicolás](https://github.com/QHX0329)
 * [Segura Gómez, Rafael](https://github.com/rafseggom)
+* [Test Error](https://example.com/esta-pagina-seguro-que-no-existe)
 
 # Resumen de total de reuniones empleadas en el equipo
 * Total de reuniones: 3
