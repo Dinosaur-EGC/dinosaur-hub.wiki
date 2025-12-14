@@ -21,6 +21,16 @@ _Nota: la Issue 2 corresponde a la mejora de la fucionalidad del WI-100, necesar
 * Wiki: añadido el diario del equipo ([Diario del Equipo](https://github.com/Dinosaur-EGC/dinosaur-hub/wiki/Diario-de-Equipo)) y mejorado de la portada del Wiki ([Home](https://github.com/Dinosaur-EGC/dinosaur-hub/wiki)) 
 
 ### Luque Ruiz, Javier
+* WI individual asignado: #72 ([Issue 4](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/4) | [Issue 20](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/20))  
+_Nota: la Issue 2 corresponde a la refactorización de la fucionalidad del WI-72, necesaria debido a los cambios realizados en la implementación de la WI-104_
+
+* WI grupal trabajado: #104 ([Issue 3](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/3))
+
+* Tests realizados: pruebas unitarias ([Issue 26](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/26)), de integración([Issue27](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/27)),de carga ([Issue 28](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/28)) y de interfaz ([Issue 29](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/29)) para la WI-72. Dichas pruebas están, respectivamente, en los archivos _test_unit.py_, _test_integration.py_, _locustfile.py_ y _test_selenium.py_ de la carpeta _tests_ del módulo _cart_.
+
+* Fix del módulo _explore_: algunos bugs corregidos debido a la refactorización del WI #104.([Issue 34](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/34))
+
+* Mejora del CI de la Wiki ([Issue 35](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/35)): optimizado el workflow de la Wiki para evitar falsos positivos y que nos avise automáticamente creando una issue cuando haya enlaces rotos reales.
 
 ### Parrilla Geniz, Nicolás
 
