@@ -39,7 +39,9 @@ _Nota: la Issue 2 corresponde a la refactorización de la fucionalidad del WI-72
 
 * WI grupal trabajado: #103 ([Issue 2](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/2))
 
-* Tests realizados: pruebas unitarias, de rutas y de interfaz ([Issue 38](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/38)) para la WI-69. Dichas pruebas se encuentran en los archivos _test_unit.py_, _test_routes.py_ y _test_selenium.py_ dentro de la carpeta _tests_ del módulo _profile_.
+* Tests realizados: 
+   * Pruebas unitarias, de rutas y de interfaz ([Issue 38](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/38)) para la WI-69. Dichas pruebas se encuentran en los archivos _test_unit.py_, _test_routes.py_ y _test_selenium.py_ dentro de la carpeta _tests_ del módulo _profile_.
+    * Pruebas unitarias, de rutas y de seeders ([Issue 49](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/49)) para la WI-103 (Fakenodo). Dichas pruebas se encuentran en los archivos _test_unit.py_, _test_routes.py_ y _test_seeders.py_ dentro de la carpeta _tests_ del módulo _fakenodo_.
 
 * Despliegue en Render de la aplicación en producción (y de la base de datos en filess).
 
