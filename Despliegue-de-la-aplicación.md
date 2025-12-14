@@ -24,6 +24,11 @@ pip install -r requirements.txt
 flask run --host=0.0.0.0 --reload --debug
 ```
 
+4.1 También posible el comando personalizado de rosemary "devrun"
+```bash
+rosemary devrun
+```
+
 _______
 
 # Despliegue en línea (Render & Filess.io)
