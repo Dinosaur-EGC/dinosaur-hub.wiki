@@ -35,3 +35,19 @@ _Nota: la Issue 2 corresponde a la refactorización de la fucionalidad del WI-72
 ### Parrilla Geniz, Nicolás
 
 ### Segura Gómez, Rafael
+* WI individual asignado: #69 ([Issue 1](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/1))
+
+* WI grupal trabajado: #103 ([Issue 2](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/2))
+
+* Tests realizados: pruebas unitarias, de rutas y de interfaz ([Issue 38](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/38)) para la WI-69. Dichas pruebas se encuentran en los archivos _test_unit.py_, _test_routes.py_ y _test_selenium.py_ dentro de la carpeta _tests_ del módulo _profile_.
+
+* Despliegue en Render de la aplicación en producción.
+
+* Creación endpoint extra _/version_ para tener un seguimiento de la versión actual, leída desde la imagen Docker y despliegue en Render.
+
+* Creación y configuración de workflows de CI/CD ([Issue 12](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/12)), implementando los siguientes flujos de trabajo:
+    * _CD_dockerhub.yml_: Automatización del despliegue y publicación de la imagen del contenedor en [Dockerhub](https://hub.docker.com/r/rafseggom/dinosaurhub).
+    * _CI.yml_: Integración continua que ejecuta la batería de pruebas y verificaciones de calidad del código.
+    * _bump_version.yml_: Gestión automática del versionado del proyecto mediante GitHub Actions.
+    * _docker_checker.yml_: Verificación de la correcta construcción y configuración de los contenedores Docker.
+    * _security.yml_: Ejecución de análisis de seguridad para detectar vulnerabilidades en el código.
