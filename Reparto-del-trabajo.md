@@ -41,7 +41,7 @@ _Nota: la Issue 2 corresponde a la refactorización de la fucionalidad del WI-72
 
 * Tests realizados: pruebas unitarias, de rutas y de interfaz ([Issue 38](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/38)) para la WI-69. Dichas pruebas se encuentran en los archivos _test_unit.py_, _test_routes.py_ y _test_selenium.py_ dentro de la carpeta _tests_ del módulo _profile_.
 
-* Despliegue en Render de la aplicación en producción.
+* Despliegue en Render de la aplicación en producción (y de la base de datos en filess).
 
 * Creación endpoint extra _/version_ para tener un seguimiento de la versión actual, leída desde la imagen Docker y despliegue en Render.
 
