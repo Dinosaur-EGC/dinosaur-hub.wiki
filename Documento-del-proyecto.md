@@ -151,7 +151,7 @@ EXIT;
 **3. Clonado y Configuración del Entorno**
 Clonamos el repositorio y configuramos las variables de entorno base.
 ```bash
-git clone [https://github.com/Dinosaur-EGC/dinosaur-hub.git](https://github.com/Dinosaur-EGC/dinosaur-hub.git)
+git clone https://github.com/Dinosaur-EGC/dinosaur-hub.git
 cd dinosaur-hub
 cp .env.local.example .env
 # Ignoramos el módulo webhook en local ya que es para producción
