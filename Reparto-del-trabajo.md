@@ -16,7 +16,11 @@ _Nota: la Issue 2 corresponde a la refactorización de la fucionalidad del WI-70
 * WI individual asignado: #100 ([Issue 6](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/6) | [Issue 17](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/17))  
 _Nota: la Issue 2 corresponde a la mejora de la fucionalidad del WI-100, necesaria debido a un bug que surgió._
 
-* Tests realizados: pruebas unitarias ([commit asociado](https://github.com/Dinosaur-EGC/dinosaur-hub/commit/5331613a3d487ddb66615604f73a3880bbbea708)), de carga ([Issue 18](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/18)) y de interfaz ([Issue 18](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/18)) para la WI-100. Dichas pruebas están en los archivos _app/modules/dataset/tests/test_trending.py_, _app/modules/dataset/tests/test_selenium.py_ y _app/modules/dataset/tests/locustfile.py_.
+* Tests realizados: 
+- pruebas unitarias ([commit asociado](https://github.com/Dinosaur-EGC/dinosaur-hub/commit/5331613a3d487ddb66615604f73a3880bbbea708))
+- de carga ([Issue 18](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/18))
+- de interfaz ([Issue 18](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/18)) para la WI-100, ([Issue 56](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/56)) para la WI-103.
+Dichas pruebas están en los archivos _app/modules/dataset/tests/test_trending.py_, _app/modules/dataset/tests/test_selenium.py_ y _app/modules/dataset/tests/locustfile.py_.
 
 * Wiki: añadido el diario del equipo ([Diario del Equipo](https://github.com/Dinosaur-EGC/dinosaur-hub/wiki/Diario-de-Equipo)) y mejorado de la portada del Wiki ([Home](https://github.com/Dinosaur-EGC/dinosaur-hub/wiki)) 
 
