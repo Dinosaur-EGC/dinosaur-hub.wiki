@@ -120,20 +120,97 @@ Para ilustrar el proceso, si quisiéramos cambiar el icono de la web (favicon), 
 
 ### Entorno de desarrollo
 
-Se utiliza un entorno contenerizado estándar para evitar conflictos de versiones.
+Para facilitar la colaboración y el despliegue, documentamos dos formas de levantar el entorno: mediante una instalación manual en un entorno virtual (recomendada para desarrollo profundo) y mediante Docker (recomendada para despliegue rápido).
 
-**Requisitos:**
-* Docker y Docker Compose.
-* Git.
+#### Opción A: Instalación Manual (Entorno Virtual)
 
-**Instalación y Puesta en Marcha:**
-1.  **Clonado:** `git clone https://github.com/Dinosaur-EGC/dinosaur-hub.git`
-2.  **Variables:** `cp .env.local.example .env`
-3.  **Ejecución:** `docker-compose -f docker/docker-compose.dev.yml up --build`
-4.  **Datos:** Inicializar la base de datos con `rosemary db:migrate` y `rosemary db:seed`.
+Esta opción requiere Ubuntu 22.04 LTS o superior y Python 3.12+.
 
-La aplicación levanta en `http://localhost:5000`.
+**1. Actualización del sistema e instalación de MariaDB**
+Preparamos el sistema e instalamos el gestor de base de datos.
+```bash
+sudo apt update -y && sudo apt upgrade -y
+sudo apt install mariadb-server -y
+sudo systemctl start mariadb
+sudo mysql_secure_installation
+```
+*(Durante la configuración segura, aceptar los valores por defecto y establecer la contraseña root como `dinosaurhubdb_root_password`).*
 
+**2. Configuración de la Base de Datos**
+Accedemos a la consola de MariaDB (`sudo mysql -u root -p`) e introducimos los siguientes comandos para crear las bases de datos y el usuario:
+```sql
+CREATE DATABASE dinosaurhubdb;
+CREATE DATABASE dinosaurhubdb_test;
+CREATE USER 'dinosaurhubdb_user'@'localhost' IDENTIFIED BY 'dinosaurhubdb_password';
+GRANT ALL PRIVILEGES ON dinosaurhubdb.* TO 'dinosaurhubdb_user'@'localhost';
+GRANT ALL PRIVILEGES ON dinosaurhubdb_test.* TO 'dinosaurhubdb_user'@'localhost';
+FLUSH PRIVILEGES;
+EXIT;
+```
+
+**3. Clonado y Configuración del Entorno**
+Clonamos el repositorio y configuramos las variables de entorno base.
+```bash
+git clone [https://github.com/Dinosaur-EGC/dinosaur-hub.git](https://github.com/Dinosaur-EGC/dinosaur-hub.git)
+cd dinosaur-hub
+cp .env.local.example .env
+# Ignoramos el módulo webhook en local ya que es para producción
+echo "webhook" > .moduleignore
+```
+
+**4. Entorno Virtual y Dependencias**
+Creamos el entorno virtual, lo activamos e instalamos las dependencias (incluyendo Rosemary en modo editable para usar el CLI).
+```bash
+sudo apt install python3.12-venv
+python3.12 -m venv venv
+source venv/bin/activate
+pip install --upgrade pip
+pip install -r requirements.txt
+pip install -e ./
+```
+
+**5. Inicialización de Datos y Ejecución**
+Aplicamos las migraciones, poblamos la base de datos con datos de prueba y levantamos el servidor usando el comando simplificado de Rosemary:
+```bash
+flask db upgrade
+rosemary db:seed
+rosemary devrun
+```
+La aplicación estará disponible en `http://localhost:5000`.
+
+---
+
+#### Opción B: Instalación con Docker
+
+Esta opción encapsula todas las dependencias en contenedores, ideal para probar sin instalar librerías en el host.
+
+**Requisitos:** Docker y Docker Compose.
+
+**1. Configuración de Variables**
+Copiamos el fichero de ejemplo específico para Docker.
+```bash
+cp .env.docker.example .env
+```
+
+**2. Ejecución de Contenedores**
+Levantamos los servicios (Web, DB, Fakenodo) en segundo plano.
+```bash
+docker compose -f docker/docker-compose.dev.yml up -d
+```
+*Nota: Si se han modificado ficheros Dockerfile o requirements, añadir el flag `--build` al comando anterior para reconstruir las imágenes.*
+
+**3. Verificación**
+Comprobamos que los contenedores están corriendo correctamente.
+```bash
+docker ps
+```
+La aplicación estará disponible en `http://localhost` (puerto 80).
+
+**4. Detener el entorno**
+Para parar los contenedores y eliminar los volúmenes (necesario si se quiere reiniciar la base de datos totalmente limpia):
+```bash
+docker compose -f docker/docker-compose.dev.yml down -v
+```
 ---
 
 ### Ejercicio de propuesta de cambio
