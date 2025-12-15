@@ -1,8 +1,11 @@
 # Documento del Proyecto: Dinosaur-Hub
 
 **Grupo:** 2 (Turno de mañana)
+
 **Curso Académico:** 2025-2026
+
 **Nombre del Proyecto:** Dinosaur-Hub
+
 **Repositorio:** [https://github.com/Dinosaur-EGC/dinosaur-hub](https://github.com/Dinosaur-EGC/dinosaur-hub)
 
 ---
@@ -10,8 +13,6 @@
 # Apartados del documento
 
 ## Indicadores del proyecto
-
-(_A continuación se detallan los enlaces a las evidencias para analizar los indicadores_)
 
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Work Item Principal | Dificultad |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -31,7 +32,7 @@
 
 ## Integración con otros equipos
 
-En el presente ciclo de desarrollo **no se ha realizado integración con otros equipos**. Esta decisión se tomó para priorizar la autonomía del grupo y mantener una consistencia temática estricta sobre fósiles de dinosaurios, evitando dependencias externas que pudieran desviar el alcance o el diseño de nuestra aplicación.
+**No se ha realizado integración con otros equipos**. Esta decisión se tomó para priorizar la autonomía del grupo y mantener una consistencia temática estricta sobre fósiles de dinosaurios, evitando dependencias externas que pudieran desviar el alcance o el diseño de nuestra aplicación.
 
 ---
 
