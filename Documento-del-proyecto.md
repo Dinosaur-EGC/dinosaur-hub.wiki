@@ -212,6 +212,12 @@ Esta opción encapsula todas las dependencias en contenedores, ideal para probar
 
 **Requisitos:** Docker y Docker Compose.
 
+** Atención: ** Asegurate de no tener arrancado mysql ni mariadb antes de desplegar con Docker:
+```bash
+sudo systemctl stop mariadb
+sudo systemctl stop mysql
+```
+
 **1. Configuración de Variables**
 Copiamos el fichero de ejemplo específico para Docker.
 ```bash
