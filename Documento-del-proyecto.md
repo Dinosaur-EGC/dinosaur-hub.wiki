@@ -1,57 +1,196 @@
-El documento del proyecto debe ser un documento que sintetice los aspectos del proyecto elegido para su desarrollo con respecto a los temas vistos en clases. 
+# Documento del Proyecto: Dinosaur-Hub
 
-Debe tener claramente identificados los nombres y apellidos de cada componente, grupo al que pertenecen (1, 2, o 3 mañana o tarde), curso académico, nombre del proyecto (seguir la política de nombres). Use este [[modelo de portada]] para el documento del proyecto y alójelo en su repositorio o en otro sitio accesible y que tenga posibilidad de verse el último momento de edicación. Puede usar el repositorio del proyecto usando para ello el lenguaje de [markdown](https://guides.github.com/features/mastering-markdown/) que ofrece github. En todo caso, debe ser un documento elaborado en formato [wiki]. 
+**Grupo:** 2 (Turno de mañana)
+**Curso Académico:** 2025-2026
+**Nombre del Proyecto:** Dinosaur-Hub
+**Repositorio:** [https://github.com/Dinosaur-EGC/dinosaur-hub](https://github.com/Dinosaur-EGC/dinosaur-hub)
 
-Será un documento presentado de manera profesional guardando la forma en los estilos y contenidos y con el máximo nivel de rigor académico y profesional.
+---
 
-Tenga en cuenta los siguientes aspectos: 
-
-* Siempre diferencie claramente las secciones y subsecciones y para ello use etiquetas de encabezado como las que se disponen en los lenguajes tipo _markdown_
-
-# Apartados del documento 
-
-El documento del proyecto tendrá (al menos) que sintetizar los siguientes apartados:
+# Apartados del documento
 
 ## Indicadores del proyecto
 
-(_debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces_)
+(_A continuación se detallan los enlaces a las evidencias para analizar los indicadores_)
 
-Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item| Dificultad
-------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- |  ------------- | 
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
-**TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve | H (X)/M(Y)/L(Z) |
+| Miembro del equipo | Horas | Commits | LoC | Test | Issues | Work Item Principal | Dificultad |
+| :--- | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
+| [Ayala Díaz, Francisco](https://github.com/sbf6606) | HH | XX | YY | ZZ | 5, 13, 104, 22, 21, 23 | **#70 Upload Choices** & #104 (Grupal) | M (1) / H (1) |
+| [Corti, Max Cameron](https://github.com/MaxCorti1) | HH | XX | YY | ZZ | 6, 17, 100, 18 | **#100 Trending Datasets** | M (1) |
+| [Luque Ruiz, Javier](https://github.com/Javierluqueruiz) | HH | XX | YY | ZZ | 4, 20, 72, 26-29, 34, 35 | **#72 Shopping Cart** & #104 (Grupal) | M (1) / H (1) |
+| [Parrilla Geniz, Nicolás](https://github.com/QHX0329) | HH | XX | YY | ZZ | [Completar] | **[Completar WI]** | M (1) |
+| [Segura Gómez, Rafael](https://github.com/rafseggom) | 35-40 | 49 | 2456 | 37 | [1](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/1), [2](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/2), [12](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/12), [14](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/14), [15](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/15), [38](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/38), [39](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/39), [41](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/41), [42](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/42), [49](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/49) | **#69 User Profile**, #103 Fakenodo (Grupal) & CI/CD | L (1) / H (1) |
+| **TOTAL** | **tHH** | **tXX** | **tYY** | **tZZ** | **tII** | Desarrollo de Dinosaur-Hub | **H(3)/M(4)/L(1)** |
 
-La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
-  * Horas: número de horas empleadas en el proyecto
-  * Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
-  * LoC (líneas de código): solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros
-  * Test: solo contar los test realizados por el equipo nuevos
-  * Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
-  * Work Item: principal WI del que se ha hecho cargo el miembro del proyecto
-  * Dificultad: señalar el grado de dificultad en cada caso. Además, en los totales, poner cuántos se han hecho de cada grado de dificultad entre paréntesis. 
+**Notas sobre la dificultad:**
+* **High (H):** Tareas grupales complejas como la refactorización (#104) y la simulación de servicios externos (Fakenodo #103).
+* **Medium (M):** Funcionalidades core como el carrito, subida de archivos y tendencias.
+* **Low (L):** Gestión de perfiles de usuario.
+
+---
 
 ## Integración con otros equipos
-Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración: 
-* [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
-* [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
-* [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
 
-## Resumen ejecutivo (800 palabras aproximadamente)
-Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. 
+En el presente ciclo de desarrollo **no se ha realizado integración con otros equipos**. Esta decisión se tomó para priorizar la autonomía del grupo y mantener una consistencia temática estricta sobre fósiles de dinosaurios, evitando dependencias externas que pudieran desviar el alcance o el diseño de nuestra aplicación.
 
-## Descripción del sistema (1.500 palabras aproximadamente)
-Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
+---
 
-## Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
-Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente. 
+## Resumen ejecutivo
 
-### Entorno de desarrollo (800 palabras aproximadamente)
-Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
+**Dinosaur-Hub** es una evolución de la plataforma *uvlhub* adaptada específicamente para el ámbito de la paleontología, permitiendo la gestión de datasets de fósiles de dinosaurios en formato CSV. El objetivo del proyecto ha sido transformar la herramienta base en un sistema funcional y preparado para un entorno productivo, mejorando tanto la interfaz de usuario como la infraestructura subyacente.
+
+El trabajo se ha centrado en añadir funcionalidades esenciales para los investigadores: un sistema de perfiles para gestionar la identidad del usuario, un "carrito" para facilitar la descarga agrupada de múltiples datasets y un algoritmo de tendencias para visibilizar el contenido más activo.
+
+Desde el punto de vista técnico, se ha puesto énfasis en la profesionalización del flujo de trabajo. Se ha implementado un sistema de Integración y Despliegue Continuo (CI/CD) para automatizar tareas y se ha desarrollado **Fakenodo**, un servicio interno que simula la API de Zenodo, permitiendo realizar pruebas de asignación de DOIs sin depender de la disponibilidad del servicio real de terceros.
+
+---
+
+## Descripción del sistema
+
+### Visión Arquitectónica
+Dinosaur-Hub mantiene la arquitectura monolítica modular basada en **Flask (Python)** del proyecto original, utilizando **MariaDB** para la persistencia de datos. Cada funcionalidad principal (Autenticación, Datasets, Perfiles, Carrito) se organiza en módulos independientes, lo que facilita el mantenimiento y la organización del código. Todo el sistema está contenerizado con **Docker**, asegurando que el entorno de ejecución sea idéntico en desarrollo y producción.
+
+### Componentes y Funcionalidades Clave
+
+1.  **Gestión de Datasets (CSV):**
+    El sistema permite la subida, validación y almacenamiento de archivos CSV que contienen datos sobre fósiles. Se ha añadido lógica para calcular y mostrar datasets "en tendencia" basándose en su actividad reciente.
+
+2.  **Módulo de Perfil (Profile):**
+    Permite a los usuarios registrados consultar y editar su información personal, así como visualizar de forma centralizada todos los datasets que han subido a la plataforma.
+
+3.  **Sistema de Carrito (Cart):**
+    Implementa una funcionalidad de almacenamiento temporal (basada en sesión) que permite a los usuarios seleccionar varios datasets de diferentes autores y proceder a su descarga conjunta en un único archivo comprimido.
+
+4.  **Servicio Fakenodo (Simulación):**
+    Es un servicio desarrollado para emular los endpoints básicos de la API de Zenodo. Su función es interceptar las peticiones de publicación y devolver respuestas simuladas de éxito o error, permitiendo verificar el flujo completo de la aplicación sin realizar llamadas reales a Internet.
+
+### Cambios Desarrollados Explícitamente
+* **Soporte CSV:** Adaptación de la subida de archivos para aceptar y validar formato CSV.
+* **Módulo Profile:** Creación de vistas y controladores para la gestión de usuarios.
+* **Módulo Cart:** Lógica de negocio para la agrupación y descarga de elementos.
+* **Infraestructura CI/CD:** Creación de workflows de GitHub Actions para testing y despliegue.
+* **Infraestructura Docker:** Configuración de contenedores y scripts de automatización.
+
+---
+
+## Visión global del proceso de desarrollo
+
+El equipo ha seguido una metodología ágil rigurosa, apoyada en la automatización y la trazabilidad de **GitHub**. El flujo de trabajo estandarizado para cualquier funcionalidad ha sido el siguiente:
+
+1.  **Gestión del Tablero (Projects):**
+    Todo comienza creando una **Issue** en el backlog. Se le asigna un responsable, una etiqueta de prioridad y, al comenzar a trabajar, se mueve la tarjeta a la columna **"In Progress"**.
+
+2.  **Creación de Rama (Vinculación):**
+    Para asegurar la trazabilidad, la rama de trabajo se crea **directamente desde la interfaz web de GitHub** dentro de la propia Issue. Esto vincula automáticamente la rama con la tarea y la hace nacer desde la rama de integración `trunk`.
+
+3.  **Desarrollo Local:**
+    El desarrollador baja la rama a su máquina (`git fetch` y `git checkout`), realiza el código y ejecuta las pruebas unitarias y de interfaz en su entorno Docker local.
+
+4.  **Integración y Merge:**
+    Una vez finalizado el trabajo local y pasados los tests:
+    * Se hace **Push** al repositorio remoto.
+    * Se realiza el merge de la rama de la funcionalidad hacia **`trunk`**.
+    * Se comprueba que la integración es correcta y se pasan los tests nuevamente.
+    * Finalmente, se hace merge de `trunk` hacia **`main`**.
+
+5.  **CI/CD y Finalización:**
+    El merge a `main` dispara los pipelines de Integración Continua (CI). El equipo espera a que los workflows finalicen (pruebas y calidad) y se despliegue en producción. Una vez verificado todo, la Issue se mueve a la columna **"Done"** y se borra la rama de la tarea.
+
+### Ciclo de Vida y Herramientas
+1.  **Codificación:** Desarrollo en local utilizando contenedores Docker para aislar dependencias.
+2.  **Testing:** Ejecución de pruebas unitarias (`pytest`) y de interfaz (`selenium`) antes de subir cambios.
+3.  **Integración Continua (CI):**
+    Se ha configurado el workflow `CI.yml` en **GitHub Actions**. Este flujo se dispara automáticamente al realizar un *push* hacia las ramas `main` o `trunk`. Su función es ejecutar la batería de pruebas y comprobar el estilo de código, sirviendo como mecanismo de aviso sobre la salud del código.
+4.  **Despliegue Continuo (CD):**
+    El despliegue se gestiona mediante el workflow `CD_dockerhub.yml`. Al realizarse un *merge* o *push* directo a la rama `main`, este proceso construye la imagen Docker y la sube al registro público. Posteriormente, un webhook notifica a la plataforma **Render** para que descargue la nueva imagen y reinicie el servicio, haciendo efectivos los cambios en producción automáticamente.
+
+### Ejemplo de Ciclo de Cambio: Cambiar el Favicon
+Para ilustrar el proceso, si quisiéramos cambiar el icono de la web (favicon), los pasos serían:
+
+1.  **Issue:** Crear una tarea "Actualizar Favicon" en el tablero.
+2.  **Rama:** Crear la rama `chore/update-favicon` desde `develop`.
+3.  **Cambio:** Reemplazar el archivo `app/static/img/favicon.ico` por la nueva versión.
+4.  **Commit:** `git commit -m "chore: update application favicon"`.
+5.  **Push:** Subir la rama al repositorio. GitHub Actions ejecutará el CI (tests).
+6.  **Merge:** Al fusionar la rama con `main`, se dispara el CD.
+7.  **Despliegue:** GitHub construye la imagen con el nuevo icono, la sube a DockerHub y Render actualiza la web. En unos minutos, el nuevo icono es visible.
+
+---
+
+### Entorno de desarrollo
+
+Se utiliza un entorno contenerizado estándar para evitar conflictos de versiones.
+
+**Requisitos:**
+* Docker y Docker Compose.
+* Git.
+
+**Instalación y Puesta en Marcha:**
+1.  **Clonado:** `git clone https://github.com/Dinosaur-EGC/dinosaur-hub.git`
+2.  **Variables:** `cp .env.local.example .env`
+3.  **Ejecución:** `docker-compose -f docker/docker-compose.dev.yml up --build`
+4.  **Datos:** Inicializar la base de datos con `rosemary db:migrate` y `rosemary db:seed`.
+
+La aplicación levanta en `http://localhost:5000`.
+
+---
 
 ### Ejercicio de propuesta de cambio
-Se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
+
+**Objetivo:** Sustituir el icono de la pestaña del navegador (favicon) por una nueva versión corporativa y desplegar el cambio siguiendo el flujo oficial.
+
+**Pasos detallados:**
+
+1.  **Gestión en Web:**
+    * Crear la Issue "Actualizar Favicon" en GitHub y asignar un desarrollador como responsable.
+    * Mover a "In Progress".
+    * En la barra lateral de la Issue, pulsar en "Create a branch" (dejando `trunk` como origen) para crear la rama `chore/update-favicon`.
+
+2.  **Entorno Local:**
+    En la terminal, traemos la nueva rama creada en la web y nos movemos a ella:
+    ```bash
+    git fetch origin
+    git checkout chore/update-favicon
+    ```
+
+3.  **Implementación:**
+    Sustituimos el archivo de imagen antiguo por el nuevo:
+    ```bash
+    cp /ruta/nuevo_favicon.ico app/static/img/favicon.ico
+    ```
+
+4.  **Verificación Local:**
+    Levantamos el entorno para asegurar que el cambio se ve bien y no rompe nada:
+    ```bash
+    rosemary devrun
+    ```
+
+5.  **Envío (Commit & Push):**
+    ```bash
+    git add app/static/img/favicon.ico
+    git commit -m "chore: update application favicon"
+    git push origin chore/update-favicon
+    ```
+
+6.  **Integración:**
+    * Desde la consola local, hacemos **Merge** de `chore/update-favicon` a `trunk`.
+    * Si los tests pasan, hacemos **Merge** de `trunk` a `main`.
+
+7.  **Despliegue:**
+    Esperamos a que las **GitHub Actions** (CI/CD) terminen exitosamente. Verificamos en la web de producción que el icono ha cambiado y movemos la Issue a **"Done"**.
+
+8. **Borrado de rama:** 
+    Limpiamos y borramos la rama que hemos usado para el desarrollo para no entorpecer el desarrollo futuro.
+
+---
 
 ### Conclusiones y trabajo futuro
-Se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
+
+**Conclusiones:**
+Dinosaur-Hub ha logrado consolidar una base técnica sólida y profesionalizada. Hemos mejorado el trabajo con módulos diferentes, a integrar CI y CD para cosas realmente útiles, automatizar y a trabajar mejor. Es buena preparación para trabajar en grupo, un poco caos a veces pero ha sido útil.
+
+**Problema:**
+1.  **Falta de interés real:** UVLHub es un proyecto muy interesante, eso es un hecho. Pero "meterle mano" a un proyecto ajeno, del que apenas se entiende nada y que está tan avanzado, es desincentivador para los estudiantes, sentimiento que se acrecenta cuando los Work Items los tienes que elegir y no pensarlos (aunque, uniendo ideas, sería imposible pensar un Work Item para un proyecto que no sabes ni de qué va). No se me ocurre ninguna propuesta para mejorar ésto, pero es la sensación que hemos tenido muchos compañeros.
+
+**Propuesta:**
+1.  **Flexibilidad en la metodología:** Hay muchas normas. Se entiende que se quiere "sentar" unas bases de trabajo y una metodología de trabajo acorde a la industria y al Open Source, pero te sientes ajeno en tu propio repositorio. Tener que hacer una rama, una issue y 2 merges para cambiar una "/" en una línea que te ha patinado es poner piedras en el camino. Permitir Pull Requests para ver mejor entre todos los cambios, permitir otra metodología de trabajo más laxa o permitir cambios _MUY MENORES_ directamente en _main_ no creo que moleste demasiado. 
