@@ -21,7 +21,7 @@
 | [Luque Ruiz, Javier](https://github.com/Javierluqueruiz) | HH | XX | YY | ZZ | 4, 20, 72, 26-29, 34, 35 | **#72 Shopping Cart** & #104 Evolving into DinosaurHub (Grupal) | M (1) / H (1) |
 | [Parrilla Geniz, Nicolás](https://github.com/QHX0329) | 40 | 41 | 1272 | 19 | 7, 9, 10, 19, 33, 43 | **#89 Two-factor authentication(2FA)** & CI/CD | H (1) |
 | [Segura Gómez, Rafael](https://github.com/rafseggom) | 35-40 | 49 | 2456 | 37 | [1](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/1), [2](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/2), [12](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/12), [14](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/14), [15](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/15), [38](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/38), [39](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/39), [41](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/41), [42](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/42), [49](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/49) | **#69 User Profile**, #103 Fakenodo (Grupal) & CI/CD | L (1) / H (1) |
-| **TOTAL** | **tHH** | **tXX** | **tYY** | **tZZ** | **tII** | Desarrollo de Dinosaur-Hub | **H(3)/M(4)/L(1)** |
+| **TOTAL** | **tHH** | **tXX** | **tYY** | **tZZ** | **tII** | Desarrollo de Dinosaur-Hub | **H(4)/M(2)/L(1)** |
 
 **Notas sobre la dificultad:**
 * **High (H):** Tareas grupales complejas como la refactorización (#104), la simulación de servicios externos (Fakenodo #103) y funcionalidades como el 2FA.
