@@ -19,7 +19,7 @@
 | [Ayala Díaz, Francisco](https://github.com/sbf6606) | 40 | 49 | 2290 | 12 | 5, 13, 104, 22, 21, 23 | **#70 Upload from ZIP/GitHub** & #104 Evolving into DinosaurHub (Grupal) & CD | H (2) |
 | [Corti, Max Cameron](https://github.com/MaxCorti1) | HH | XX | YY | ZZ | 6, 17, 100, 18 | **#100 Trending Datasets** | M (1) |
 | [Luque Ruiz, Javier](https://github.com/Javierluqueruiz) | HH | XX | YY | ZZ | 4, 20, 72, 26-29, 34, 35 | **#72 Shopping Cart** & #104 Evolving into DinosaurHub (Grupal) | M (1) / H (1) |
-| [Parrilla Geniz, Nicolás](https://github.com/QHX0329) | 40 | 41 | 1272 | 19 | 7, 9, 10, 19, 33, 43 | **#89 Two-factor authentication(2FA)** & CI/CD | H (1) |
+| [Parrilla Geniz, Nicolás](https://github.com/QHX0329) | 50 | 41 | 1272 | 19 | 7, 9, 10, 19, 33, 43 | **#89 Two-factor authentication(2FA)** & #104 Evolving into DinosaurHub (Grupal) & CI/CD | H (2) |
 | [Segura Gómez, Rafael](https://github.com/rafseggom) | 35-40 | 49 | 2456 | 37 | [1](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/1), [2](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/2), [12](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/12), [14](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/14), [15](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/15), [38](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/38), [39](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/39), [41](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/41), [42](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/42), [49](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/49) | **#69 User Profile**, #103 Fakenodo (Grupal) & CI/CD | L (1) / H (1) |
 | **TOTAL** | **tHH** | **tXX** | **tYY** | **tZZ** | **tII** | Desarrollo de Dinosaur-Hub | **H(4)/M(2)/L(1)** |
 
