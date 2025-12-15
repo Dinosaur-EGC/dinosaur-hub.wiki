@@ -33,6 +33,15 @@ _Nota: la Issue 2 corresponde a la refactorización de la fucionalidad del WI-72
 * Mejora del CI de la Wiki ([Issue 35](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/35)): optimizado el workflow de la Wiki para evitar falsos positivos y que nos avise automáticamente creando una issue cuando haya enlaces rotos reales.
 
 ### Parrilla Geniz, Nicolás
+* WI individual asignado: #89 ([Issue 7](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/7))
+
+* WI grupal trabajado: #104 ([Issue 19](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/19))
+
+* Tests realizados:
+    * Pruebas unitarias, de integración, de carga y de interfaz ([Issue 33](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/33)) para la WI-89. Dichas pruebas se encuentran en los archivos _test_unit_2fa.py_, _test_selenium.py_ y _locustfile_ dentro de la carpeta _tests_ del módulo _auth_.
+    * Pruebas de carga ([Issue 43](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/43)) para la WI-103 y WI-104. Dichas pruebas se encuentran en los archivos _locustfile_ de las carpetas _tests_ de los módulos _fakenodo_, _flamapy_ y _hubfile_.
+
+* Creación y configuración de workflow de CI con Codacy ([Issue 9](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/9))
 
 ### Segura Gómez, Rafael
 * WI individual asignado: #69 ([Issue 1](https://github.com/Dinosaur-EGC/dinosaur-hub/issues/1))
